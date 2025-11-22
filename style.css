@@ -1,0 +1,106 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #ffffff; /* White background */
+  padding: 40px;
+  display: flex;
+  justify-content: center;
+}
+
+.container {
+  width: 90%;
+  max-width: 900px;
+}
+
+h1 {
+  text-align: center;
+  color: #1e63ff; /* Blue heading */
+  margin-bottom: 25px;
+  font-size: 32px;
+  font-weight: 600;
+}
+
+.table-card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  overflow-x: auto;
+  border: 1px solid #e5e5e5;
+}
+
+/* TABLE */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+/* HEADER */
+thead tr {
+  background: #1e63ff; /* Blue */
+  color: #fff;
+}
+
+thead th {
+  padding: 15px;
+  text-align: left;
+  font-size: 16px;
+}
+
+/* ROW STYLES */
+tbody td {
+  padding: 14px 16px;
+  font-size: 15px;
+  border-bottom: 1px solid #eaeaef;
+}
+
+/* Alternating row colors (light + slightly darker) */
+tbody tr:nth-child(odd) {
+  background: #f7f9fc; /* Light grey */
+}
+
+tbody tr:nth-child(even) {
+  background: #eef2f7; /* Slightly darker grey */
+}
+
+/* Hover effect */
+tbody tr:hover {
+  background: #dfe8ff; /* Light blue highlight */
+  transition: 0.2s ease;
+}
+
+.update-btn {
+  background: #06b120;
+  color: white;
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+.delete-btn {
+  background: #fb1f1f;
+  color: white;
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.2s;
+}
+.update-btn:hover {
+  background: #06b120;
+  transform: scale(1.05);
+}
+.delete-btn:hover {
+  background: #fb1f1f;
+  transform: scale(1.05);
+}
